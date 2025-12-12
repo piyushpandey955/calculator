@@ -1,0 +1,82 @@
+/* All Buttons Container */
+.buttons-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    width: 100%;
+    max-width: 450px;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+
+/* Special Buttons (=, AC) */
+.special-button {
+    border: none;
+    border-radius: 15px;
+    width: 70px;
+    height: 70px;
+    cursor: pointer;
+    margin: auto;
+    font-size: 20px;
+    font-weight: 600;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: all 0.2s ease;
+}
+
+.special-button.equals {
+    background-color: #34c759;
+    color: white;
+}
+
+.special-button.equals:hover {
+    background-color: #2fb84e;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.special-button.all-clear {
+    background-color: #ff3b30;
+    color: white;
+}
+
+.special-button.all-clear:hover {
+    background-color: #e63329;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.special-button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .buttons-grid {
+        max-width: 350px;
+        gap: 12px;
+        padding: 15px;
+    }
+    
+    .special-button {
+        width: 60px;
+        height: 60px;
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .buttons-grid {
+        max-width: 300px;
+        gap: 10px;
+        padding: 12px;
+    }
+    
+    .special-button {
+        width: 50px;
+        height: 50px;
+        font-size: 16px;
+    }
+}

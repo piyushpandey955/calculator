@@ -1,0 +1,63 @@
+/* Button Styles */
+.calc-button {
+    width: 70px;
+    height: 70px;
+    border: none;
+    border-radius: 15px;
+    margin: auto;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 600;
+    background-color: #ffffff;
+    color: #333;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: all 0.2s ease;
+}
+
+.calc-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    background-color: #f0f0f0;
+}
+
+.calc-button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Operator Buttons */
+.calc-button.operator {
+    background-color: #ff9500;
+    color: white;
+}
+
+.calc-button.operator:hover {
+    background-color: #ff8c00;
+}
+
+/* Clear Button */
+.calc-button.clear {
+    background-color: #ff3b30;
+    color: white;
+}
+
+.calc-button.clear:hover {
+    background-color: #e63329;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .calc-button {
+        width: 60px;
+        height: 60px;
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .calc-button {
+        width: 50px;
+        height: 50px;
+        font-size: 16px;
+    }
+}

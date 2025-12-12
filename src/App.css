@@ -1,0 +1,44 @@
+/* App Container */
+.app-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    gap: 40px;
+}
+
+.app-container h1 {
+    color: #ffffff;
+    font-size: 42px;
+    font-weight: 700;
+    text-align: center;
+    text-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .app-container {
+        padding: 15px;
+        gap: 30px;
+    }
+    
+    .app-container h1 {
+        font-size: 34px;
+    }
+}
+
+@media (max-width: 480px) {
+    .app-container {
+        padding: 10px;
+        gap: 20px;
+    }
+    
+    .app-container h1 {
+        font-size: 28px;
+        letter-spacing: 0.5px;
+    }
+}

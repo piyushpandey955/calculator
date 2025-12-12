@@ -1,0 +1,41 @@
+/* Input Box Styles */
+.calculator-input {
+    height: 60px;
+    width: 100%;
+    max-width: 450px;
+    border: none;
+    border-radius: 15px;
+    padding: 15px 20px;
+    font-size: 24px;
+    font-weight: 600;
+    text-align: right;
+    background-color: #ffffff;
+    color: #333;
+    box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.1);
+    outline: none;
+    cursor: default;
+}
+
+.calculator-input::placeholder {
+    color: #aaa;
+    font-weight: 400;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .calculator-input {
+        max-width: 350px;
+        height: 55px;
+        font-size: 22px;
+        padding: 12px 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .calculator-input {
+        max-width: 300px;
+        height: 50px;
+        font-size: 20px;
+        padding: 10px 15px;
+    }
+}
